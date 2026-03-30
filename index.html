@@ -168,7 +168,7 @@ const Page1 = () => (
         <BigText size={34} color={NAVY} style={{ lineHeight: 1 }}>WHO ALMOST</BigText>
         <BigText size={34} color={RED} style={{ lineHeight: 1 }}>DIDN'T.</BigText>
         <div style={{ marginTop: 8, height: 2, background: BLACK, opacity: 0.15 }} />
-        <BigText size={10} color={NAVY} style={{ letterSpacing: "0.1em", marginTop: 6 }}>BASED ON 15.3 MILLION TRUE STORIES</BigText>
+        <BigText size={10} color={NAVY} style={{ letterSpacing: "0.1em", marginTop: 6 }}>BASED ON YOUR MOST COMMON DONOR.</BigText>
       </div>
     </Panel>
 
@@ -246,8 +246,8 @@ const Page1 = () => (
 
     {/* Bottom caption */}
     <div style={{ margin: "6px 12px 10px", background: NAVY, border: `2.5px solid ${BLACK}`, padding: "7px 12px" }}>
-      <BigText size={13} color={AMBER}>YOUR DONOR ISN'T HEARTLESS.</BigText>
-      <BigText size={13} color={WHITE}>THEY DON'T THINK THEY CAN CHANGE THE WORLD.</BigText>
+      <BigText size={13} color={AMBER}>THEY DON'T THINK THEY CAN CHANGE IT.</BigText>
+      <BigText size={13} color={WHITE}>YOU CAN PROVE THEM WRONG.</BigText>
     </div>
   </div>
 );
@@ -435,18 +435,6 @@ const Page4 = () => (
 
     {/* What the donor actually becomes */}
     <div style={{ display: "flex", flexDirection: "column", gap: 5, margin: "0 12px", flex: 1, minHeight: 0, overflow: "hidden" }}>
-      <Panel style={{ flex: 1, background: "#0d0d0d", minHeight: 0, overflow: "hidden" }}>
-        <HalftoneBg color={RED} opacity={0.05} size={5} />
-        <div style={{ padding: "8px 12px", height: "100%", display: "flex", flexDirection: "column", justifyContent: "center" }}>
-          <Caption text="WHAT CHANGES WHEN YOU TAP" bg={RED} color={WHITE} />
-          <div style={{ marginTop: 8 }}>
-            <BigText size={13} color={WHITE}>Not the world.</BigText>
-            <BigText size={13} color={WHITE}>Not even the child. Not yet.</BigText>
-            <BigText size={13} color={AMBER} style={{ marginTop: 4 }}>You become someone</BigText>
-            <BigText size={13} color={AMBER}>who showed up.</BigText>
-          </div>
-        </div>
-      </Panel>
       <Panel style={{ flex: 1, background: "#0a1628", minHeight: 0, overflow: "hidden" }}>
         <HalftoneBg color={AMBER} opacity={0.05} size={5} />
         <div style={{ padding: "8px 12px", height: "100%", display: "flex", flexDirection: "column", justifyContent: "center" }}>
@@ -498,8 +486,8 @@ const Page5 = () => (
         <Caption text="THIS COMIC IS THE BRIEF." bg={AMBER} color={BLACK} />
 
         {/* Phone showing comic */}
-        <div style={{ display: "flex", justifyContent: "center", margin: "10px 0 8px" }}>
-          <svg viewBox="0 0 100 120" width="80" height="96">
+        <div style={{ display: "flex", justifyContent: "center", margin: "4px 0 4px" }}>
+          <svg viewBox="0 0 100 120" width="64" height="76">
             <rect x="35" y="100" width="30" height="18" rx="8" fill="#c8a882" stroke={BLACK} strokeWidth="1.5" />
             <rect x="20" y="10" width="60" height="95" rx="6" fill="#1a1a1a" stroke={BLACK} strokeWidth="2.5" />
             <rect x="24" y="20" width="52" height="76" rx="2" fill="#0A1628" />
@@ -552,7 +540,7 @@ const Page5 = () => (
             style={{ width: "100%", marginBottom: 8 }}
           />
           <SpeechBubble
-            text="I know how to build it. 15+ years. Tim Hortons. CAMH. Guinness across Africa. Both sides of the brief."
+            text="I know how to build it. 15+ years. Tim Hortons. CAMH. Mackenzie Health Foundation. Guinness across Africa. Both sides of the brief."
             color={NAVY}
             textColor={WHITE}
             pointing="top"
